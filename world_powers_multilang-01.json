@@ -1,0 +1,26 @@
+{
+  "languages": ["fr", "en", "ar"],
+  "titles": {
+    "fr": { "x": "Années", "y": "Puissance", "heading": "Puissances mondiales dominantes à travers l’histoire" },
+    "en": { "x": "Years", "y": "Power", "heading": "World Dominant Powers Throughout History" },
+    "ar": { "x": "السنوات", "y": "القوة", "heading": "القوى العالمية المهيمنة عبر التاريخ" }
+  },
+  "powers": [
+    { "id": "egypt", "name": { "fr": "Égypte ancienne", "en": "Ancient Egypt", "ar": "مصر القديمة" }, "start": -3100, "end": -30 },
+    { "id": "babylon", "name": { "fr": "Babylone", "en": "Babylon", "ar": "بابل" }, "start": -1894, "end": -539 },
+    { "id": "greece", "name": { "fr": "Grèce antique", "en": "Ancient Greece", "ar": "اليونان القديمة" }, "start": -800, "end": -146 },
+    { "id": "carthage", "name": { "fr": "Carthage", "en": "Carthage", "ar": "قرطاج" }, "start": -800, "end": -146 },
+    { "id": "rome", "name": { "fr": "Rome", "en": "Rome", "ar": "روما" }, "start": -509, "end": 476 },
+    { "id": "byzantine", "name": { "fr": "Empire Byzantin", "en": "Byzantine Empire", "ar": "الإمبراطورية البيزنطية" }, "start": 330, "end": 1453 },
+    { "id": "umayyad", "name": { "fr": "Empire Omeyyade", "en": "Umayyad Empire", "ar": "الخلافة الأموية" }, "start": 661, "end": 750 },
+    { "id": "abbasid", "name": { "fr": "Empire Abbasside", "en": "Abbasid Empire", "ar": "الخلافة العباسية" }, "start": 750, "end": 950 },
+    { "id": "ottoman", "name": { "fr": "Empire Ottoman", "en": "Ottoman Empire", "ar": "الدولة العثمانية" }, "start": 1299, "end": 1683 },
+    { "id": "spanish", "name": { "fr": "Empire Espagnol", "en": "Spanish Empire", "ar": "الإمبراطورية الإسبانية" }, "start": 1500, "end": 1700 },
+    { "id": "portuguese", "name": { "fr": "Empire Portugais", "en": "Portuguese Empire", "ar": "الإمبراطورية البرتغالية" }, "start": 1450, "end": 1650 },
+    { "id": "france", "name": { "fr": "France", "en": "France", "ar": "فرنسا" }, "start": 1600, "end": 1815 },
+    { "id": "british", "name": { "fr": "Empire Britannique", "en": "British Empire", "ar": "الإمبراطورية البريطانية" }, "start": 1815, "end": 1914 },
+    { "id": "europe_weakened", "name": { "fr": "Puissances européennes affaiblies / transition", "en": "Weakened European Powers / Transition", "ar": "القوى الأوروبية الضعيفة / الانتقال" }, "start": 1918, "end": 1945 },
+    { "id": "ussr", "name": { "fr": "URSS (apogée)", "en": "USSR (peak)", "ar": "الاتحاد السوفييتي (ذروة)" }, "start": 1950, "end": 1991 },
+    { "id": "usa", "name": { "fr": "États-Unis", "en": "United States", "ar": "الولايات المتحدة" }, "start": 1945, "end": 2025 }
+  ]
+}

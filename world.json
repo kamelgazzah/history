@@ -1,0 +1,77 @@
+{
+  "languages": ["fr", "en", "ar"],
+  "titles": {
+    "fr": { "x": "Années", "y": "Puissance", "heading": "Puissances mondiales dominantes à travers l’histoire" },
+    "en": { "x": "Years", "y": "Power", "heading": "World Dominant Powers Throughout History" },
+    "ar": { "x": "السنوات", "y": "القوة", "heading": "القوى العالمية المهيمنة في العالم عبر التاريخ" }
+  },
+  "ui": {
+    "fr": {
+      "from": "De",
+      "to": "à"
+    },
+    "en": {
+      "from": "From",
+      "to": "to"
+    },
+    "ar": {
+      "from": "من",
+      "to": "إلى"
+    }
+  }, 
+
+  "powers": [
+  {"id":"sumer","start":-3500,"end":-2300,"color":"#e74c3c","name":{"fr":"Civilisation sumérienne","en":"Sumerian Civilization","ar":"الحضارة السومرية"}},
+  {"id":"egypt","start":-3100,"end":-30, "color":"#e74c3c","name":{"fr":"Égypte ancienne","en":"Ancient Egypt","ar":"مصر القديمة"}},
+  {"id":"minoans","start":-2700,"end":-1450,"color":"#e74c3c","name":{"fr":"Civilisation minoenne","en":"Minoan Civilization","ar":"الحضارة المينوية"}},
+  {"id":"elam","start":-2700,"end":-539,"color":"#e74c3c","name":{"fr":"Empire d’Elam","en":"Elam Empire","ar":"إمبراطورية عيلام"}},
+  {"id":"indus","start":-2600,"end":-1900,"color":"#e74c3c","name":{"fr":"Civilisation de la vallée de l’Indus","en":"Indus Valley Civilization","ar":"حضارة وادي السند"}},
+  
+  {"id":"akkadian_empire","start":-2334,"color":"#e74c3c","end":-2154,"name":{"fr":"Empire d’Akkad","en":"Akkadian Empire","ar":"الإمبراطورية الأكادية"}},
+  {"id":"shang","start":-1600,"end":-1046,"color":"#e74c3c","name":{"fr":"Dynastie Shang (Chine)","en":"Shang Dynasty (China)","ar":"أسرة شانغ (الصين)"}},
+  {"id":"mycenaean","start":-1600,"end":-1100,"color":"#e74c3c","name":{"fr":"Civilisation mycénienne","en":"Mycenaean Civilization","ar":"الحضارة الميسينية"}},
+  {"id":"hittites","start":-1600,"end":-1178,"color":"#e74c3c","name":{"fr":"Empire Hittite","en":"Hittite Empire","ar":"الإمبراطورية الحثية"}},
+
+  {"id":"assyrien_empire","start":-1400,"end":-609,"color":"#e74c3c","name":{"fr":"Empire assyrien","en":"Assyrian Empire","ar":"الإمبراطورية الآشورية"}},
+  {"id":"phenicians","start":-1200,"end":-539,"color":"#e74c3c","name":{"fr":"Phéniciens","en":"Phoenicians","ar":"الفينيقيون"}},
+  {"id":"olmecs","start":-1200,"end":-400,"color":"#e74c3c","name":{"fr":"Civilisation olmèque","en":"Olmec Civilization","ar":"حضارة الأولمك"}},
+  {"id":"greece","start":-800,"end":-146,"color":"#e74c3c","name":{"fr":"Grèce antique","en":"Ancient Greece","ar":"اليونان القديمة"}},
+  {"id":"carthage","start":-800,"end":-146,"color":"#e74c3c","name":{"fr":"Carthage","en":"Carthage","ar":"قرطاج"}},
+ 
+  {"id":"rome","start":-509,"end":476,"color":"#e74c3c","name":{"fr":"Rome","en":"Rome","ar":"روما"}},
+   {"id":"maurya","start":-321,"end":-185,"color":"#e74c3c","name":{"fr":"Empire Maurya","en":"Maurya Empire","ar":"الإمبراطورية المورية"}},
+  {"id":"china_han","start":-206,"end":220,"color":"#e74c3c","name":{"fr":"Empire Han (Chine)","en":"Han Empire (China)","ar":"إمبراطورية هان (الصين)"}},
+  {"id":"aksum","start":100,"end":940,"color":"#e74c3c","name":{"fr":"Royaume d’Aksoum","en":"Kingdom of Aksum","ar":"مملكة أكسوم"}},
+  {"id":"ghana","start":300,"end":1200,"color":"#e74c3c","name":{"fr":"Empire du Ghana","en":"Ghana Empire","ar":"إمبراطورية غانا"}},
+  {"id":"gupta","start":320,"end":550,"color":"#e74c3c","name":{"fr":"Empire Gupta","en":"Gupta Empire","ar":"الإمبراطورية الغوبتية"}},
+  {"id":"byzantine","start":330,"end":1453,"color":"#e74c3c","name":{"fr":"Empire Byzantin","en":"Byzantine Empire","ar":"الإمبراطورية البيزنطية"}},
+  {"id":"china_tang","start":618,"end":907,"color":"#e74c3c","name":{"fr":"Empire Tang (Chine)","en":"Tang Empire (China)","ar":"إمبراطورية تانغ (الصين)"}},
+  {"id":"umayyad","start":661,"end":750,"color":"#e74c3c","name":{"fr":"Empire Omeyyade","en":"Umayyad Empire","ar":"الخلافة الأموية"}},
+  {"id":"abbasid","start":750,"end":1258,"color":"#e74c3c","name":{"fr":"Empire Abbasside","en":"Abbasid Empire","ar":"الخلافة العباسية"}},
+  {"id":"aghlabid","start":800,"end":909,"color":"#e74c3c","name":{"fr":"Dynastie Aghlabide","en":"Aghlabid Dynasty","ar":"الدولة الأغلبيّة"}},
+  {"id":"maya_postclassic","start":900,"end":1524,"color":"#e74c3c","name":{"fr":"Civilisation Maya (période postclassique)","en":"Maya Civilization (Postclassic)","ar":"حضارة المايا (المرحلة المتأخرة)"}},
+  {"id":"korea","start":918,"end":1910,"color":"#e74c3c","name":{"fr":"Corée (Goryeo/Joseon)","en":"Korea (Goryeo/Joseon)","ar":"كوريا (كوريو/جوسون)"}},
+  {"id":"almoravid","start":1040,"end":1147,"color":"#e74c3c","name":{"fr":"Empire Almoravide","en":"Almoravid Empire","ar":"الدولة المرابطية"}},
+  {"id":"great_zimbabwe","start":1100,"end":1450,"color":"#e74c3c","name":{"fr":"Grand Zimbabwe","en":"Great Zimbabwe","ar":"زيمبابوي الكبرى"}},
+  {"id":"almohad","start":1147,"end":1269,"color":"#e74c3c","name":{"fr":"Empire Almohade","en":"Almohad Empire","ar":"الدولة الموحدية"}},  
+  {"id":"hafsid","start":1229,"end":1574,"color":"#e74c3c","name":{"fr":"Dynastie Hafside","en":"Hafsid Dynasty","ar":"الدولة الحفصية"}},
+  {"id":"mali","start":1235,"end":1600,"color":"#e74c3c","name":{"fr":"Empire du Mali","en":"Mali Empire","ar":"إمبراطورية مالي"}},
+  {"id":"ottoman","start":1299,"end":1922,"color":"#e74c3c","name":{"fr":"Empire Ottoman","en":"Ottoman Empire","ar":"الدولة العثمانية"}},
+  {"id":"aztec","start":1325,"end":1521,"color":"#e74c3c","name":{"fr":"Empire Aztèque","en":"Aztec Empire","ar":"الإمبراطورية الأزتكية"}},
+  {"id":"portuguese","start":1415,"end":1999,"color":"#e74c3c","name":{"fr":"Empire Portugais","en":"Portuguese Empire","ar":"الإمبراطورية البرتغالية"}},
+  {"id":"inca","start":1438,"end":1533,"color":"#e74c3c","name":{"fr":"Empire Inca","en":"Inca Empire","ar":"الإمبراطورية الإنكا"}},
+  {"id":"spanish","start":1492,"end":1975,"color":"#e74c3c","name":{"fr":"Empire Espagnol","en":"Spanish Empire","ar":"الإمبراطورية الإسبانية"}},
+  {"id":"france","start":1534,"end":1962,"color":"#e74c3c","name":{"fr":"France","en":"France","ar":"فرنسا"}},
+  {"id":"japan_tokugawa","start":1603,"end":1868,"color":"#e74c3c","name":{"fr":"Japon (ère Tokugawa)","en":"Japan (Tokugawa era)","ar":"اليابان (عهد توكوغاوا)"}},
+  {"id":"netherlands","start":1602,"end":1975,"color":"#e74c3c","name":{"fr":"Empire néerlandais","en":"Dutch Empire","ar":"الإمبراطورية الهولندية"}},
+  {"id":"british","start":1707,"end":1997,"color":"#e74c3c","name":{"fr":"Empire Britannique","en":"British Empire","ar":"الإمبراطورية البريطانية"}},
+  {"id":"italy","start":1861,"end":1946,"color":"#e74c3c","name":{"fr":"Italie unifiée","en":"Unified Italy","ar":"إيطاليا الموحدة"}},
+  {"id":"german","start":1871,"end":1918,"color":"#e74c3c","name":{"fr":"Empire allemand","en":"German Empire","ar":"الإمبراطورية الألمانية"}},
+  {"id":"belgium","start":1885,"end":1960,"color":"#e74c3c","name":{"fr":"Empire belge","en":"Belgian Empire","ar":"الإمبراطورية البلجيكية"}},
+  {"id":"europe_weakened","start":1918,"end":1945,"color":"#e74c3c","name":{"fr":"Puissances européennes affaiblies / transition","en":"Weakened European Powers / Transition","ar":"القوى الأوروبية الضعيفة / الانتقال"}},
+  {"id":"ussr","start":1950,"end":1991,"color":"#e74c3c","name":{"fr":"URSS","en":"USSR","ar":"الاتحاد السوفييتي"}},
+  {"id":"usa","start":1945,"end":2025,"color":"#e74c3c","name":{"fr":"États-Unis","en":"United States","ar":"الولايات المتحدة"}}
+]
+
+}
+

@@ -1,0 +1,69 @@
+{
+  "powers": [
+    {
+      "name": "Carthage",
+      "start": -800,
+      "end": -146
+    },
+    {
+      "name": "Rome",
+      "start": -509,
+      "end": 476
+    },
+    {
+      "name": "Empire Byzantin",
+      "start": 330,
+      "end": 1453
+    },
+    {
+      "name": "Empire Omeyyade",
+      "start": 661,
+      "end": 750
+    },
+    {
+      "name": "Empire Abbasside",
+      "start": 750,
+      "end": 950
+    },
+    {
+      "name": "Empire Ottoman",
+      "start": 1299,
+      "end": 1683
+    },
+    {
+      "name": "Empire Espagnol",
+      "start": 1500,
+      "end": 1700
+    },
+    {
+      "name": "Empire Portugais",
+      "start": 1450,
+      "end": 1650
+    },
+    {
+      "name": "France",
+      "start": 1600,
+      "end": 1815
+    },
+    {
+      "name": "Empire Britannique",
+      "start": 1815,
+      "end": 1914
+    },
+    {
+      "name": "Puissances européennes affaiblies / transition",
+      "start": 1918,
+      "end": 1945
+    },
+    {
+      "name": "URSS (apogée)",
+      "start": 1950,
+      "end": 1991
+    },
+    {
+      "name": "États-Unis",
+      "start": 1945,
+      "end": 2025
+    }
+  ]
+}

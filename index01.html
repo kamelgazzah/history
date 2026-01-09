@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Puissances mondiales dominantes</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f6f8;
+      margin: 40px;
+    }
+
+    h1 {
+      text-align: center;
+    }
+
+    canvas {
+      background: white;
+      padding: 20px;
+      border-radius: 8px;
+    }
+  </style>
+</head>
+<body>
+
+<h1>Puissances mondiales dominantes à travers l’histoire</h1>
+
+<canvas id="timelineChart" height="120"></canvas>
+
+<script>
+fetch("world_powers_timeline.json")
+  .then(response => response.json())
+  .then(data => {
+    const labels = data.powers.map(p => p.name);
+
+    const datasets = [{
+      label: "Période de domination",
+      data: data.powers.map(p => [p.start, p.end]),
+      backgroundColor: [
+        "#8e44ad",
+        "#c0392b",
+        "#2980b9",
+        "#27ae60",
+        "#16a085",
+        "#d35400",
+        "#f39c12",
+        "#2c3e50",
+        "#34495e"
+      ],
+      borderWidth: 1,
+      borderColor: "#333"
+    }];
+
+    const ctx = document.getElementById("timelineChart").getContext("2d");
+
+    new Chart(ctx, {
+      type: "bar",
+      data: {
+        labels: labels,
+        datasets: datasets
+      },
+      options: {
+        indexAxis: "y",
+        responsive: true,
+        plugins: {
+          tooltip: {
+            callbacks: {
+              label: function(context) {
+                const range = context.raw;
+                return `De ${range[0]} à ${range[1]}`;
+              }
+            }
+          }
+        },
+        scales: {
+          x: {
+            title: {
+              display: true,
+              text: "Années"
+            }
+          },
+          y: {
+            title: {
+              display: true,
+              text: "Puissance"
+            }
+          }
+        }
+      }
+    });
+  });
+</script>
+
+</body>
+</html>

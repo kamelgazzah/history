@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Dominant Powers</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/patternomaly@1.3.2/dist/patternomaly.min.js"></script>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f6f8;
+            margin: 10px;
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 10px;
+            font-size: 16px;
+            color: darkblue;
+        }
+
+        canvas {
+            background: white;
+            padding: 10px;
+            border-radius: 8px;
+        }
+
+        .lang-switch {
+            text-align: right;
+            margin-bottom: 10px;
+            size: small;
+        }
+
+        .lang-switch button {
+            margin: 0 5px;
+            padding: 5px 10px;
+            font-weight: bold;
+            cursor: pointer;
+            color: rgb(89, 71, 255);
+            background-color: burlywood;
+            border: thin solid gray;
+            border-radius: 4px;
+            text-size-adjust: calc();
+            size: small;
+        }
+    </style>
+</head>
+
+<body>
+
+
+    <div id="area-container"
+        style="display:grid; align-items:center; gap:8px; position:absolute; top:20px; left:20px; z-index:10; min-width:850px; padding: 50;">
+        <div id="area-selector" style="display:flex; align-items:center; gap:8px;">
+            <label for="areaDropdown" id="areaLabel" style="font-weight:bold;"></label>
+            <select id="areaDropdown">
+                <option value="world">World</option>
+                <option value="tunisia">Tunisia</option>
+                <option value="libya">Libya</option>
+                <option value="algeria">Algeria</option>
+                <option value="morocco">Morocco</option>
+                <option value="egypt">Egypt</option>
+                <option value="france">France</option>
+                <option value="usa">USA</option>
+                <option value="spain">Spain</option>  
+                <!-- tu pourras ajouter d'autres zones ici -->
+            </select>
+            <div id="flag" style="display:flex; align-items:center; gap:8px;"></div>
+        </div>
+    </div>
+
+
+    <div class="lang-switch">
+        <button data-lang="fr">FR</button>
+        <button data-lang="en">EN</button>
+        <button data-lang="ar">عربي</button>
+    </div>
+
+    <h1 id="chart-heading">Puissances mondiales dominantes à travers l’histoire</h1>
+
+    <!-- Hauteur du canvas plus compacte -->
+    <canvas id="timelineChart" height="120"></canvas>
+
+    <script>
+        let chartInstance = null;
+        let chartData = null;
+        let currentLang = 'ar';
+        // traduction du label
+        const areaLabelText = {
+            fr: "Sélectionner l'aire :",
+            en: "Select the area:",
+            ar: "اختر المنطقة:"
+        };
+        const areaDropdown = document.getElementById("areaDropdown");
+        const areaLabel = document.getElementById("areaLabel");
+        areaLabel.textContent = areaLabelText[currentLang];
+
+        const areaLabels = {
+            world: { fr: "Monde", en: "World", ar: "العالم" },
+            tunisia: { fr: "Tunisie", en: "Tunisia", ar: "تونس" },
+            algeria: { fr: "Algérie", en: "Algeria", ar: "الجزائر"},
+            morocco: { fr: "Maroc", en: "Morocco", ar: "المغرب"},
+            libya: { fr: "Libye", en: "Libya", ar: "ليبيا" },
+            egypt: { fr: "Égypte", en: "Egypt", ar: "مصر"},
+            france: { fr: "France", en: "France", ar: "فرنسا" },
+            usa: { fr: "États-Unis", en: "USA", ar: "الولايات المتحدة"},
+            spain: { fr: "Espagne", en: "Spain", ar: "إسبانيا"}
+        };
+
+
+
+        // récupérer la valeur stockée ou dans l'URL
+        const urlParams = new URLSearchParams(window.location.search);
+        let selectedArea = urlParams.get("area") || localStorage.getItem("selectedArea") || "world";
+
+        // mettre à jour le dropdown
+        areaDropdown.value = selectedArea;
+
+        // fonction pour changer l'aire
+        function changeArea(area) {
+            // stocker dans le localStorage
+            localStorage.setItem("selectedArea", area);
+            // mettre à jour l'URL sans recharger la page
+            const newUrl = new URL(window.location);
+            newUrl.searchParams.set("area", area);
+            window.history.replaceState({}, "", newUrl);
+            // recharger les données du nouveau JSON
+            if (!area) area = "world";
+            loadChart(area);
+        }
+
+        areaDropdown.addEventListener("change", (e) => {
+            changeArea(e.target.value);
+            showFlag(e.target.value);
+        });
+
+        //fetch("world_powers_multilang.json")
+        function loadChart(area) {
+            const urlParams = new URLSearchParams(window.location.search);
+            area = urlParams.get("area") || "world";
+            showFlag(area);
+            //console.log(area); // affichera la valeur de area ou "world" par défaut
+            fetch(`${area}.json`)
+                .then(response => response.json())
+                .then(data => {
+                    chartData = data;
+                    titles = data.titles;
+                    drawChart(currentLang);
+
+                    // Switch de langue
+                    document.querySelectorAll(".lang-switch button").forEach(btn => {
+                        btn.addEventListener("click", () => {
+                            currentLang = btn.getAttribute("data-lang");
+                            const dropdown = document.getElementById("areaDropdown");
+                            [...dropdown.options].forEach(opt => {
+                                opt.textContent = areaLabels[opt.value][currentLang];
+                            });
+                            areaLabel.textContent = areaLabelText[currentLang];
+                            drawChart(currentLang);
+                        });
+                    });
+                });
+        }
+
+        function drawChart(lang) {
+            const labels = chartData.powers.map(p => p.name[lang]);
+            const datasets = [{
+                label: chartData.titles[lang].heading,
+                data: chartData.powers.map(p => [p.start, p.end]),
+                /*backgroundColor: [
+                    "#8e44ad", "#c0392b", "#2980b9", "#27ae60", "#16a085",
+                    "#d35400", "#f39c12", "#2c3e50", "#34495e", "#9b59b6",
+                    "#e67e22", "#1abc9c", "#d3544e"
+                ],*/
+                backgroundColor: chartData.powers.map(p => {
+                    const baseColor = p.color || "#3498db";
+                    return p.type === "invasion"
+                        ? window.pattern.draw('diagonal', baseColor)
+                        : baseColor;
+                }),
+
+                borderWidth: .5,
+                borderDash: chartData.powers.map(p =>
+                    p.type === "invasion" ? [4, 4] : []
+                ),
+                borderColor: "#333",
+                barPercentage: 5.0,    // barre plus fine
+                categoryPercentage: 0.2 // moins d'espace entre les lignes
+            }];
+
+            const ctx = document.getElementById("timelineChart").getContext("2d");
+
+            if (chartInstance) chartInstance.destroy();
+
+            chartInstance = new Chart(ctx, {
+                type: 'bar',
+                data: { labels: labels, datasets: datasets },
+                options: {
+                    indexAxis: 'y',
+                    responsive: true,
+                    plugins: {
+                        legend: { display: false },
+                        tooltip: {
+                            callbacks: {
+                                label: function (context) {
+                                    const range = context.raw;
+                                    const t = chartData.ui[currentLang];
+                                    return `${t.from} ${range[0]} ${t.to} ${range[1]}`;
+                                }
+                            }
+                        }
+                    },
+                    scales: {
+                        y: {
+                            title: {
+                                display: true,
+                                text: titles[currentLang].y,
+                                font: {
+                                    size: 14,
+                                    weight: "bold"
+                                }
+                            },
+                            ticks: {
+                                autoSkip: false,   // force l'affichage de tous les labels
+                                maxRotation: 0,
+                                font: {
+                                    size: 8   // 🔽 réduire si trop serré
+                                }
+                            },
+                            barPercentage: 0.8,    // réduit la hauteur de la barre
+                            categoryPercentage: 1.0,
+
+                        }
+                    },
+                    x: {
+                        title: {
+                            display: true,
+                            text: titles[currentLang].x,
+                            font: {
+                                size: 8,
+                                weight: "bold"
+                            }
+                        },
+                        ticks: {
+                            stepSize: 200,  // 👈 distance logique entre deux colonnes (années)
+                            font: { size: 8 }
+                        }
+                    }
+
+                }
+            });
+
+            document.getElementById("chart-heading").innerText = chartData.titles[lang].heading;
+        }
+        // fonction qui retourne le lien du drapeau selon le pays
+        function showFlag(area) {
+            const flagDiv = document.getElementById("flag");
+            let flagUrl = "";
+
+            // associer chaque aire à son drapeau (ici URLs ou chemins locaux)
+            switch (area) {
+                case "world":
+                    flagUrl = "https://www.citypng.com/public/uploads/preview/transparent-hd-internet-globe-blue-icon-701751695035228s3pzw5luvt.png"; // icône monde
+                    break;
+                case "tunisia":
+                    flagUrl = "https://upload.wikimedia.org/wikipedia/commons/c/ce/Flag_of_Tunisia.svg";
+                    break;
+                // ajouter d'autres pays ici
+                case "algeria":
+                    flagUrl = "https://upload.wikimedia.org/wikipedia/commons/7/77/Flag_of_Algeria.svg";
+                    break;
+                case "morocco":
+                    flagUrl = "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Flag_of_Morocco.svg/1280px-Flag_of_Morocco.svg.png";
+                    break;
+                    case "libya":
+                    flagUrl = "https://upload.wikimedia.org/wikipedia/commons/0/05/Flag_of_Libya.svg";
+                    break;
+                    case "egypt":
+                    flagUrl = "https://upload.wikimedia.org/wikipedia/commons/f/fe/Flag_of_Egypt.svg";
+                    break;
+                    case "france":
+                    flagUrl = "https://upload.wikimedia.org/wikipedia/en/c/c3/Flag_of_France.svg";
+                    break;
+                case "usa":
+                    flagUrl = "https://upload.wikimedia.org/wikipedia/en/a/a4/Flag_of_the_United_States.svg";
+                    break;
+                case "spain":
+                    flagUrl = "https://upload.wikimedia.org/wikipedia/en/9/9a/Flag_of_Spain.svg";
+                    break;
+                default:
+                    flagUrl = ""; // rien si inconnu
+            }
+
+            if (flagUrl) {
+                flagDiv.innerHTML = `<img src="${flagUrl}" alt="${area} flag" style="width:40px; height:30px;">`;
+            } else {
+                flagDiv.innerHTML = "";
+            }
+        }
+
+        loadChart(selectedArea);
+    </script>
+
+</body>
+
+</html>

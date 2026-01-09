@@ -1,0 +1,29 @@
+{
+  "languages": ["fr", "en", "ar"],
+  "titles": {
+    "fr": { "x": "Années", "y": "Puissance", "heading": "Puissances dominantes en Tunisie à travers l’histoire" },
+    "en": { "x": "Years", "y": "Power", "heading": "Dominant Powers in Tunisia Throughout History" },
+    "ar": { "x": "السنوات", "y": "القوة", "heading": "القوى المهيمنة في تونس عبر التاريخ" }
+  },
+  "ui": {
+    "fr": { "from": "De", "to": "à" },
+    "en": { "from": "From", "to": "to" },
+    "ar": { "from": "من", "to": "إلى" }
+  },
+  "powers": [
+    {"id":"carthage","start":-814,"end":-146,"name":{"fr":"Carthage","en":"Carthage","ar":"قرطاج"}},
+    {"id":"roman_province","start":-146,"end":439,"name":{"fr":"Province romaine d’Afrique","en":"Roman Africa Province","ar":"ولاية إفريقيا الرومانية"}},
+    {"id":"vandals","start":439,"end":534,"name":{"fr":"Royaume vandale","en":"Vandal Kingdom","ar":"مملكة الوندال"}},
+    {"id":"byzantine","start":534,"end":698,"name":{"fr":"Empire Byzantin","en":"Byzantine Empire","ar":"الإمبراطورية البيزنطية"}},
+    {"id":"umayyad","start":698,"end":750,"name":{"fr":"Califat Omeyyade","en":"Umayyad Caliphate","ar":"الخلافة الأموية"}},
+    {"id":"abbasid","start":750,"end":800,"name":{"fr":"Califat Abbasside","en":"Abbasid Caliphate","ar":"الخلافة العباسية"}},
+    {"id":"aghlabid","start":800,"end":909,"name":{"fr":"Dynastie Aghlabide","en":"Aghlabid Dynasty","ar":"الدولة الأغلبيّة"}},
+    {"id":"fatimid","start":909,"end":1171,"name":{"fr":"Califat Fatimide","en":"Fatimid Caliphate","ar":"الخلافة الفاطمية"}},
+    {"id":"zirid","start":972,"end":1148,"name":{"fr":"Dynastie ziride (Sanhajite)","en":"Zirid Dynasty (Sanhaja)","ar":"الدولة الزيرية (الصنهاجية)"}},
+    {"id":"almohad","start":1159,"end":1238,"name":{"fr":"Empire Almohade","en":"Almohad Empire","ar":"الدولة الموحدية"}},
+    {"id":"hafsid","start":1238,"end":1574,"name":{"fr":"Dynastie Hafside","en":"Hafsid Dynasty","ar":"الدولة الحفصية"}},
+    {"id":"ottoman","start":1574,"end":1881,"name":{"fr":"Empire Ottoman (Tunisie)","en":"Ottoman Empire (Tunisia)","ar":"الدولة العثمانية (تونس)"}},
+    {"id":"french_protectorate","start":1881,"end":1956,"name":{"fr":"Protectorat français","en":"French Protectorate","ar":"الحماية الفرنسية"}},
+    {"id":"tunisia_independent","start":1956,"end":2025,"name":{"fr":"Tunisie indépendante","en":"Independent Tunisia","ar":"تونس المستقلة"}}
+  ]
+}

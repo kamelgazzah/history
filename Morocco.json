@@ -1,0 +1,35 @@
+{
+  "languages": ["fr", "en", "ar"],
+  "titles": {
+    "fr": { "x": "Années", "y": "Puissance", "heading": "Puissances dominantes au Maroc à travers l’histoire" },
+    "en": { "x": "Years", "y": "Power", "heading": "Dominant Powers in Morocco Throughout History" },
+    "ar": { "x": "السنوات", "y": "القوة", "heading": "القوى المهيمنة في المغرب عبر التاريخ" }
+  },
+  "ui": {
+    "fr": { "from": "De", "to": "à" },
+    "en": { "from": "From", "to": "to" },
+    "ar": { "from": "من", "to": "إلى" }
+  },
+  "powers": [
+    {"id":"casae_marittima","start":-800,"end":-146,"type":"dynasty","name":{"fr":"Carthage (littoral marocain)","en":"Carthage (Moroccan coast)","ar":"قرطاج (ساحل المغرب)"}},
+    {"id":"mauritania_tingitana","start":-202,"end":44,"type":"dynasty","name":{"fr":"Maurétanie Tingitane","en":"Mauretania Tingitana","ar":"موريطانيا الطنجية"}},
+    {"id":"roma_maroc","start":44,"end":429,"type":"dynasty","name":{"fr":"Empire romain (Maroc)","en":"Roman Empire (Morocco)","ar":"الإمبراطورية الرومانية (المغرب)"}},
+    {"id":"vandals","start":429,"end":534,"type":"dynasty","name":{"fr":"Vandales","en":"Vandals","ar":"الفاندال"}},
+    {"id":"byzantine","start":534,"end":647,"type":"dynasty","name":{"fr":"Empire Byzantin (Maroc)","en":"Byzantine Empire (Morocco)","ar":"الإمبراطورية البيزنطية (المغرب)"}},
+    {"id":"umayyad","start":647,"end":750,"type":"dynasty","name":{"fr":"Empire Omeyyade","en":"Umayyad Empire","ar":"الخلافة الأموية"}},
+    {"id":"abbasid","start":750,"end":788,"type":"dynasty","name":{"fr":"Empire Abbasside (Maroc)","en":"Abbasid Empire (Morocco)","ar":"الخلافة العباسية (المغرب)"}},
+    {"id":"idrisid","start":788,"end":974,"type":"dynasty","name":{"fr":"Dynastie Idrisside","en":"Idrisid Dynasty","ar":"السلالة الإدريسية"}},
+    {"id":"zenata_berber","start":974,"end":1059,"type":"dynasty","name":{"fr":"Dynasties berbères zenata","en":"Zenata Berber Dynasties","ar":"السلالات الزناتية البربرية"}},
+    {"id":"almoravids","start":1050,"end":1147,"type":"dynasty","name":{"fr":"Dynastie almoravide","en":"Almoravid Dynasty","ar":"الدولة المرابطية"}},
+    {"id":"almohades","start":1147,"end":1269,"type":"dynasty","name":{"fr":"Dynastie almohade","en":"Almohad Dynasty","ar":"الدولة الموحدية"}},
+    {"id":"merinides","start":1244,"end":1465,"type":"dynasty","name":{"fr":"Dynastie mérinide","en":"Marinid Dynasty","ar":"السلالة المرينية"}},
+    {"id":"ceuta_portuguese","start":1415,"end":1580,"type":"dynasty","name":{"fr":"Occupation portugaise (Ceuta)","en":"Portuguese Occupation (Ceuta)","ar":"الاحتلال البرتغالي (سبتة)"}},
+    {"id":"wattassides","start":1472,"end":1554,"type":"dynasty","name":{"fr":"Dynastie wattasside","en":"Wattasid Dynasty","ar":"السلالة الوطاسية"}},
+    {"id":"melilla_spanish","start":1497,"end":2025,"type":"dynasty","name":{"fr":"Occupation espagnole (Melilla)","en":"Spanish Occupation (Melilla)","ar":"الاحتلال الإسباني (مليلية)"}},    
+    {"id":"saadians","start":1510,"end":1659,"type":"dynasty","name":{"fr":"Dynastie saadienne","en":"Saadian Dynasty","ar":"السلالة السعدية"}},
+    {"id":"ceuta_spanish","start":1580,"end":2025,"type":"dynasty","name":{"fr":"Occupation espagnole (Ceuta)","en":"Spanish Occupation (Ceuta)","ar":"الاحتلال الإسباني (سبتة)"}},            
+    {"id":"alaouites","start":1666,"end":2025,"type":"dynasty","name":{"fr":"Dynastie alaouite","en":"Alaouite Dynasty","ar":"السلالة العلوية"}},
+    {"id":"french_colonization","start":1912,"end":1956,"type":"dynasty","name":{"fr":"Occupation française","en":"French Occupation","ar":"الاستعمار الفرنسي"}}
+
+  ]
+}

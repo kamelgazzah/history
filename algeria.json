@@ -1,0 +1,43 @@
+{
+  "languages": ["fr", "en", "ar"],
+  "titles": {
+    "fr": { "x": "Années", "y": "Puissance", "heading": "Puissances dominantes en Algérie à travers l’histoire" },
+    "en": { "x": "Years", "y": "Power", "heading": "Dominant Powers in Algeria Throughout History" },
+    "ar": { "x": "السنوات", "y": "القوة", "heading": "القوى المهيمنة في الجزائر عبر التاريخ" }
+  },
+  "ui": {
+    "fr": { "from": "De", "to": "à" },
+    "en": { "from": "From", "to": "to" },
+    "ar": { "from": "من", "to": "إلى" }
+  },
+
+  "powers": [
+    {"id":"carthage_influence","start":-800,"end":-146,"type":"partial","color":"#f39c12","name":{"fr":"Influence carthaginoise (Nord-Est et Nord-Centre)","en":"Carthaginian Influence (NE & NC Algeria)","ar":"تأثير قرطاج (شمال شرق وشمال وسط الجزائر)"}},
+    {"id":"numidia","start":-202,"end":46,"type":"dynasty","color":"#c0392b","name":{"fr":"Royaume de Numidie (Nord-Est et Centre)","en":"Kingdom of Numidia (North-East & Central)","ar":"مملكة نوميديا (شمال شرق ووسط)"}},  
+    {"id":"mauritania_caesariensis","start":-46,"end":439,"type":"dynasty","color":"#2980b9","name":{"fr":"Maurétanie césarienne (Ouest)","en":"Mauretania Caesariensis (West)","ar":"موريطانيا القيصرية (غرب)"}},  
+    {"id":"local_east_46_429","start":46,"end":429,"type":"partial","color":"#bdc3c7","name":{"fr":"Chefferies locales (Est)","en":"Local chiefdoms (East)","ar":"الزعامات المحلية (الشرق)"}},    
+    {"id":"vandals","start":429,"end":534,"type":"dynasty","color":"#e67e22","name":{"fr":"Vandales (Nord)","en":"Vandals (North)","ar":"الفاندال (الشمال)"}},  
+    {"id":"byzantine","start":534,"end":647,"type":"dynasty","color":"#16a085","name":{"fr":"Empire Byzantin (Nord et Centre)","en":"Byzantine Empire (North & Central)","ar":"الإمبراطورية البيزنطية (الشمال والوسط)"}},  
+    {"id":"umayyad","start":647,"end":750,"type":"dynasty","color":"#f39c12","name":{"fr":"Empire Omeyyade (Tout le territoire)","en":"Umayyad Empire (Entire territory)","ar":"الخلافة الأموية (كامل الأراضي)"}},  
+    {"id":"abbasid","start":750,"end":909,"type":"dynasty","color":"#9b59b6","name":{"fr":"Empire Abbasside (Est et Centre)","en":"Abbasid Empire (East & Central)","ar":"الخلافة العباسية (الشرق والوسط)"}},  
+    {"id":"local_west_750_909","start":750,"end":909,"type":"partial","color":"#bdc3c7","name":{"fr":"Chefferies locales (Ouest)","en":"Local chiefdoms (West)","ar":"الزعامات المحلية (الغرب)"}},
+    {"id":"fragmentation_909_1014","start":909,"end":1014,"type":"gap","color":"#bdc3c7","name":{"fr":"Fragmentation / Chefferies locales","en":"Fragmentation / Local chiefdoms","ar":"تجزئة / زعامات محلية"}},  
+    {"id":"hammadides","start":1014,"end":1152,"type":"dynasty","color":"#d35400","name":{"fr":"Dynastie hammadide (Est)","en":"Hammadid Dynasty (East)","ar":"الدولة الحمادية (الشرق)"}},  
+    {"id":"zirides","start":1050,"end":1148,"type":"dynasty","color":"#f39c12","name":{"fr":"Dynastie ziride (Centre)","en":"Zirid Dynasty (Central)","ar":"الدولة الزيرية (الوسط)"}},  
+    {"id":"almoravides","start":1050,"end":1147,"type":"dynasty","color":"#16a085","name":{"fr":"Dynastie almoravide (Ouest)","en":"Almoravid Dynasty (West)","ar":"الدولة المرابطية (الغرب)"}},  
+    {"id":"hilalian","start":1050,"end":1150,"type":"invasion","color":"#7f8c8d","name":{"fr":"Invasions hilaliennes (Centre et Est)","en":"Hilalian invasion (Central & East)","ar":"الغزو الهلالي (الوسط والشرق)"}},  
+    {"id":"almohades","start":1159,"end":1236,"type":"dynasty","color":"#27ae60","name":{"fr":"Dynastie almohade (Tout le territoire)","en":"Almohad Dynasty (Entire territory)","ar":"الدولة الموحدية (كامل الأراضي)"}},  
+    {"id":"hafsides","start":1236,"end":1517,"type":"dynasty","color":"#9b59b6","name":{"fr":"Dynastie hafside (Est)","en":"Hafsides (East)","ar":"الحفصيون (الشرق)"}},  
+    {"id":"merinides_west","start":1236,"end":1554,"type":"dynasty","color":"#2980b9","name":{"fr":"Mérinides (Ouest et Centre)","en":"Marinids (West & Central)","ar":"المغاربة المرينيون (غرب ووسط)"}},  
+    {"id":"tribes_locales","start":1236,"end":1517,"type":"partial","color":"#16a085","name":{"fr":"Chefferies locales / tribus","en":"Local chiefdoms / tribes","ar":"الزعامات المحلية / القبائل"}},  
+    {"id":"oran_spanish_1509_1708","start":1509,"end":1708,"type":"dynasty","name":{"fr":"Occupation espagnole (Oran)","en":"Spanish Occupation (Oran)","ar":"الاحتلال الإسباني (وهران)"}},    
+    {"id":"ottoman_direct","start":1516,"end":1671,"type":"dynasty","color":"#2980b9","name":{"fr":"Empire Ottoman (Algérie)","en":"Ottoman Empire (Algeria)","ar":"الدولة العثمانية (الجزائر)"}},  
+    {"id":"husainid","start":1671,"end":1830,"type":"dynasty","color":"#27ae60","name":{"fr":"Dynastie Husseinite (Bey de Constantine et Alger)","en":"Husseinite Dynasty (Bey of Constantine and Algiers)","ar":"السلالة الحسينية (بايات الجزائر وقسنطينة)"}},  
+    {"id":"oran_spanish_1732_1792","start":1732,"end":1792,"type":"dynasty","name":{"fr":"Occupation espagnole (Oran)","en":"Spanish Occupation (Oran)","ar":"الاحتلال الإسباني (وهران)"}},
+    {"id":"french_coast","start":1830,"end":1962,"type":"dynasty","color":"#e74c3c","name":{"fr":"Colonisation française (Côte)","en":"French Colonization (Coastal)","ar":"الاستعمار الفرنسي (الساحل)"}},  
+    {"id":"french_sahara","start":1900,"end":1962,"type":"dynasty","color":"#c0392b","name":{"fr":"Colonisation française (Sahara)","en":"French Colonization (Sahara)","ar":"الاستعمار الفرنسي (الصحراء)"}},  
+    {"id":"algeria_independent","start":1962,"end":2025,"type":"dynasty","color":"#2c3e50","name":{"fr":"Algérie indépendante","en":"Independent Algeria","ar":"الجزائر المستقلة"}}
+  ]
+
+
+}

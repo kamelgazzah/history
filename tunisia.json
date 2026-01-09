@@ -1,0 +1,43 @@
+{
+  "languages": ["fr", "en", "ar"],
+  "titles": {
+    "fr": { "x": "Années", "y": "Puissance", "heading": "Puissances dominantes en Tunisie à travers l’histoire" },
+    "en": { "x": "Years", "y": "Power", "heading": "Dominant Powers in Tunisia Throughout History" },
+    "ar": { "x": "السنوات", "y": "القوة", "heading": "القوى المهيمنة في تونس عبر التاريخ" }
+  },
+  "ui": {
+    "fr": { "from": "De", "to": "à" },
+    "en": { "from": "From", "to": "to" },
+    "ar": { "from": "من", "to": "إلى" }
+  },
+  "powers": [
+    {"id":"carthage","start":-814,"end":-146,"name":{"fr":"Carthage","en":"Carthage","ar":"قرطاج"}},
+    {"id":"numidia_influence_tunisia","start":-400,"end":-146,"type":"partial","name":{"fr":"Influence numide (Ouest tunisien)","en":"Numidian Influence (Western Tunisia)","ar":"النفوذ النوميدي (غرب تونس)"}},
+    {"id":"roman_province","start":-146,"end":439,"name":{"fr":"Province romaine d’Afrique","en":"Roman Africa Province","ar":"ولاية إفريقيا الرومانية"}},
+    {"id":"vandals","start":439,"end":534,"name":{"fr":"Royaume vandale","en":"Vandal Kingdom","ar":"مملكة الوندال"}},
+    {"id":"byzantine","start":534,"end":698,"name":{"fr":"Empire Byzantin","en":"Byzantine Empire","ar":"الإمبراطورية البيزنطية"}},
+    {"id":"umayyad","start":698,"end":750,"name":{"fr":"Califat Omeyyade","en":"Umayyad Caliphate","ar":"الخلافة الأموية"}},
+    {"id":"abbasid","start":750,"end":800,"name":{"fr":"Califat Abbasside","en":"Abbasid Caliphate","ar":"الخلافة العباسية"}},
+    {"id":"aghlabid","start":800,"end":909,"name":{"fr":"Dynastie Aghlabide","en":"Aghlabid Dynasty","ar":"الدولة الأغلبيّة"}},
+    {"id":"fatimid","start":909,"end":1171,"name":{"fr":"Califat Fatimide","en":"Fatimid Caliphate","ar":"الخلافة الفاطمية"}},
+    {"id":"zirid","start":972,"end":1148,"name":{"fr":"Dynastie ziride (Sanhajite)","en":"Zirid Dynasty (Sanhaja)","ar":"الدولة الزيرية (الصنهاجية)"}},
+    {"id":"hilalian","start":1050,"end":1150,"name":{"fr":"Invasion hilalienne (Banū Hilāl & Sulaym)","en":"Hilalian Invasion (Banu Hilal & Sulaym)","ar":"الغزو الهلالي (بنو هلال وبنو سليم)"},"type":"invasion","style":{"pattern":"hatched","opacity":0.5}}, 
+    {"id":"almoravids_tunisia","start":1050,"end":1147,"type":"dynasty","name":{"fr":"Dynastie almoravide (Tunis Ouest)","en":"Almoravid Dynasty (Western Tunisia)","ar":"الدولة المرابطية (غرب تونس)"}},    {"id":"norman_sicily","start":1148,"end":1159,"name":{"fr":"Royaume normand de Sicile","en":"Norman Kingdom of Sicily","ar":"المملكة النورمانية في صقلية"}},
+    {"id":"al_chebbia","start":1148,"end":1159,"type":"dynasty","color":"#9b59b6","name":{"fr":"État al-Chebbia","en":"Al-Chebbia State","ar":"دولة الشابية"}},
+    {"id":"almohad","start":1159,"end":1238,"name":{"fr":"Empire Almohade","en":"Almohad Empire","ar":"الدولة الموحدية"}},
+    {"id":"hafsid","start":1238,"end":1574,"name":{"fr":"Dynastie Hafside","en":"Hafsid Dynasty","ar":"الدولة الحفصية"}},
+    {"id":"djerba_spanish","start":1520,"end":1574,"type":"dynasty","name":{"fr":"Occupation espagnole (Djerba)","en":"Spanish Occupation (Djerba)","ar":"الاحتلال الإسباني (جربة)"}},
+    {"id":"tunisia_spanish_hafsides","start":1535,"end":1574,"type":"dynasty","name":{"fr":"Occupation espagnole (Tunisie, période Hafside)","en":"Spanish Occupation (Tunisia, Hafsides era)","ar":"الاحتلال الإسباني (تونس، عهد الحفصيين)"}},
+    {"id":"tabarka_genoese","start":1540,"end":1740,"type":"dynasty","name":{"fr":"Contrôle génois (Tabarka)","en":"Genoese Control (Tabarka)","ar":"السيطرة الجنوية (تابركا)"}},
+    {"id":"ottoman_direct","start":1574,"end":1613,"type":"dynasty","color":"#2980b9","name":{"fr":"Empire Ottoman (contrôle direct)","en":"Ottoman Empire (direct control)","ar":"الدولة العثمانية (السيطرة المباشرة)"}},
+    {"id":"mouradites","start":1613,"end":1705,"type":"dynasty","name":{"fr":"Dynastie mouradite","en":"Mouradite Dynasty","ar":"السلالة المرادية"}},
+    {"id":"husseinites","start":1705,"end":1957,"type":"dynasty","name":{"fr":"Dynastie Husseinite","en":"Husseinite Dynasty","ar":"السلالة الحسينية"}},    
+    {"id":"french_protectorate","start":1881,"end":1956,"name":{"fr":"Ocuupation française","en":"French Occupation","ar":"االاحتلال الفرنسي"}},   
+    {"id":"tunisia_beys_independent","start":1956,"end":1957,"type":"state","name":{"fr":"Tunisie indépendante – Beys","en":"Independent Tunisia – Beys","ar":"تونس المستقلة – البايات"}},
+    {"id":"tunisia_bourguiba","start":1957,"end":1987,"type":"state","name":{"fr":"Tunisie sous Bourguiba","en":"Tunisia under Bourguiba","ar":"تونس في عهد بورقيبة"}},
+    {"id":"tunisia_ben_ali","start":1987,"end":2011,"type":"state","name":{"fr":"Tunisie sous Ben Ali","en":"Tunisia under Ben Ali","ar":"تونس في عهد بن علي"}},
+    {"id":"tunisia_post_revolution","start":2011,"end":2021,"type":"state","name":{"fr":"Tunisie – gouvernements post-révolution","en":"Tunisia – post-revolution governments","ar":"تونس – حكومات ما بعد الثورة"}},  
+    {"id":"tunisia_kais_saied","start":2021,"end":2025,"type":"state","name":{"fr":"Tunisie – réforme constitutionnelle (Kaïs Saïed)","en":"Tunisia – constitutional reform (Kaïs Saïed)","ar":"تونس – إصلاح دستوري (قيس سعيّد)"}}
+
+  ]
+}

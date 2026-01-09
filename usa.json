@@ -1,0 +1,27 @@
+{
+  "languages":["fr","en","ar"],
+  "titles":{
+    "fr":{"x":"Années","y":"Pouvoir dominant","heading":"Histoire politique des États-Unis"},
+    "en":{"x":"Years","y":"Dominant Power","heading":"Political History of the United States"},
+    "ar":{"x":"السنوات","y":"السلطة الحاكمة","heading":"التاريخ السياسي للولايات المتحدة"}
+  },
+  "ui":{
+    "fr":{"from":"De","to":"à"},
+    "en":{"from":"From","to":"to"},
+    "ar":{"from":"من","to":"إلى"}
+  },
+  "powers":[
+    {"id":"native_civilizations","start":-12000,"end":1492,"type":"civilizations","name":{"fr":"Civilisations amérindiennes","en":"Native American civilizations","ar":"حضارات السكان الأصليين"}},
+    {"id":"spanish_colonial","start":1513,"end":1821,"type":"colonial","name":{"fr":"Empire espagnol (Floride, Sud-Ouest)","en":"Spanish Empire (Florida, Southwest)","ar":"الإمبراطورية الإسبانية (فلوريدا والجنوب الغربي)"}},
+    {"id":"french_colonial","start":1534,"end":1763,"type":"colonial","name":{"fr":"Empire français (Nouvelle-France, Louisiane)","en":"French Empire (New France, Louisiana)","ar":"الإمبراطورية الفرنسية (فرنسا الجديدة ولويزيانا)"}},
+    {"id":"british_colonial","start":1607,"end":1776,"type":"colonial","name":{"fr":"Colonies britanniques d’Amérique","en":"British American Colonies","ar":"المستعمرات البريطانية في أمريكا"}},
+    {"id":"us_independence","start":1776,"end":1789,"type":"transition","name":{"fr":"États-Unis (Indépendance et Confédération)","en":"United States (Independence & Confederation)","ar":"الولايات المتحدة (الاستقلال والاتحاد الكونفدرالي)"}},
+    {"id":"early_republic","start":1789,"end":1861,"type":"state","name":{"fr":"République fédérale (expansion territoriale)","en":"Federal Republic (territorial expansion)","ar":"الجمهورية الفيدرالية (التوسع الإقليمي)"}},
+    {"id":"civil_war","start":1861,"end":1865,"type":"conflict","name":{"fr":"Guerre de Sécession","en":"American Civil War","ar":"الحرب الأهلية الأمريكية"}},
+    {"id":"reconstruction_industrial","start":1865,"end":1917,"type":"state","name":{"fr":"Reconstruction et industrialisation","en":"Reconstruction and industrialization","ar":"إعادة الإعمار والتصنيع"}},
+    {"id":"interwar","start":1918,"end":1941,"type":"state","name":{"fr":"Entre-deux-guerres et Grande Dépression","en":"Interwar period and Great Depression","ar":"فترة ما بين الحربين والكساد العظيم"}},
+    {"id":"ww2","start":1941,"end":1945,"type":"war","name":{"fr":"Seconde Guerre mondiale","en":"World War II","ar":"الحرب العالمية الثانية"}},
+    {"id":"cold_war","start":1945,"end":1991,"type":"superpower","name":{"fr":"Superpuissance mondiale (Guerre froide)","en":"Global superpower (Cold War)","ar":"قوة عظمى عالمية (الحرب الباردة)"}},
+    {"id":"post_cold_war","start":1991,"end":2025,"type":"superpower","name":{"fr":"Superpuissance mondiale (ère contemporaine)","en":"Global superpower (contemporary era)","ar":"قوة عظمى عالمية (العصر الحديث)"}}
+  ]
+}

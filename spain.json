@@ -1,0 +1,33 @@
+{
+  "languages":["fr","en","ar"],
+  "titles":{
+    "fr":{"x":"Années","y":"Pouvoir dominant","heading":"Histoire politique de l'Espagne"},
+    "en":{"x":"Years","y":"Dominant Power","heading":"Political History of Spain"},
+    "ar":{"x":"السنوات","y":"السلطة الحاكمة","heading":"التاريخ السياسي لإسبانيا"}
+  },
+  "ui":{
+    "fr":{"from":"De","to":"à"},
+    "en":{"from":"From","to":"to"},
+    "ar":{"from":"من","to":"إلى"}
+  },
+  "powers":[
+    {"id":"iberians","start":-3000,"end":-218,"type":"civilizations","name":{"fr":"Peuples ibériques","en":"Iberian peoples","ar":"الشعوب الإيبيرية"}},
+    {"id":"celtiberians","start":-1000,"end":-218,"type":"civilizations","name":{"fr":"Celtibères","en":"Celtiberians","ar":"السيلت الإيبيريون"}},
+    {"id":"carthage","start":-600,"end":-218,"type":"empire","name":{"fr":"Empire carthaginois","en":"Carthaginian Empire","ar":"الإمبراطورية القرطاجية"}},
+    {"id":"roman","start":-218,"end":476,"type":"empire","name":{"fr":"Empire romain","en":"Roman Empire","ar":"الإمبراطورية الرومانية"}},
+    {"id":"visigoth","start":418,"end":711,"type":"dynasty","name":{"fr":"Royaume wisigoth","en":"Visigothic Kingdom","ar":"مملكة القوط الغربيين"}},
+    {"id":"muslim_al_andalus","start":711,"end":1492,"type":"dynasty","name":{"fr":"Al-Andalus (domination musulmane)","en":"Al-Andalus (Muslim rule)","ar":"الأندلس (الحكم الإسلامي)"}},
+    {"id":"reconquista","start":722,"end":1492,"type":"conflict","name":{"fr":"Reconquista chrétienne","en":"Christian Reconquista","ar":"استعادة المسيحيين"}},
+    {"id":"crown_castile","start":1230,"end":1479,"type":"dynasty","name":{"fr":"Couronne de Castille","en":"Crown of Castile","ar":"تاج قشتالة"}},
+    {"id":"crown_aragon","start":1164,"end":1479,"type":"dynasty","name":{"fr":"Couronne d’Aragon","en":"Crown of Aragon","ar":"تاج أراغون"}},
+    {"id":"habsburg","start":1516,"end":1700,"type":"dynasty","name":{"fr":"Maison de Habsbourg","en":"House of Habsburg","ar":"بيت هابسبورغ"}},
+    {"id":"bourbon","start":1700,"end":1808,"type":"dynasty","name":{"fr":"Maison de Bourbon","en":"House of Bourbon","ar":"بيت بوربون"}},
+    {"id":"napoleonic","start":1808,"end":1813,"type":"occupation","name":{"fr":"Occupation napoléonienne","en":"Napoleonic Occupation","ar":"الاحتلال النابليوني"}},
+    {"id":"bourbon_restoration","start":1814,"end":1873,"type":"dynasty","name":{"fr":"Restauration des Bourbons","en":"Bourbon Restoration","ar":"استعادة بوربون"}},
+    {"id":"first_spanish_republic","start":1873,"end":1874,"type":"state","name":{"fr":"Première République espagnole","en":"First Spanish Republic","ar":"الجمهورية الإسبانية الأولى"}},
+    {"id":"bourbon_second_restoration","start":1874,"end":1931,"type":"dynasty","name":{"fr":"Seconde restauration Bourbon","en":"Second Bourbon Restoration","ar":"استعادة بوربون الثانية"}},
+    {"id":"second_spanish_republic","start":1931,"end":1939,"type":"state","name":{"fr":"Seconde République espagnole","en":"Second Spanish Republic","ar":"الجمهورية الإسبانية الثانية"}},
+    {"id":"franco","start":1939,"end":1975,"type":"dictatorship","name":{"fr":"Régime de Franco","en":"Franco Regime","ar":"نظام فرانكو"}},
+    {"id":"democracy","start":1975,"end":2025,"type":"state","name":{"fr":"Espagne démocratique","en":"Democratic Spain","ar":"إسبانيا الديمقراطية"}}
+  ]
+}

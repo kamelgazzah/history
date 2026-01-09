@@ -1,0 +1,40 @@
+{
+  "languages": ["fr", "en", "ar"],
+  "titles": {
+    "fr": { "x": "Années", "y": "Puissance", "heading": "Puissances dominantes en Libye à travers l’histoire" },
+    "en": { "x": "Years", "y": "Power", "heading": "Dominant Powers in Libya Throughout History" },
+    "ar": { "x": "السنوات", "y": "القوة", "heading": "القوى المهيمنة في ليبيا عبر التاريخ" }
+  },
+  "ui": {
+    "fr": { "from": "De", "to": "à" },
+    "en": { "from": "From", "to": "to" },
+    "ar": { "from": "من", "to": "إلى" }
+  },
+  "powers": [
+    
+    {"id":"libya_cyrene_greek","start":-630,"end":-330,"type":"dynasty","name":{"fr":"Colonies grecques (Cyrénaïque)","en":"Greek Colonies (Cyrenaica)","ar":"المستعمرات اليونانية (سيرينايكا)"}},
+    {"id":"libya_carthage_influence","start":-525,"end":-146,"type":"dynasty","name":{"fr":"Influence carthaginoise (Tripolitaine)","en":"Carthaginian Influence (Tripolitania)","ar":"التأثير القرطاجي (طرابلس)"}},
+    {"id":"libya_roman","start":-146,"end":395,"type":"dynasty","name":{"fr":"Empire romain (Libye)","en":"Roman Empire (Libya)","ar":"الإمبراطورية الرومانية (ليبيا)"}},
+    {"id":"libya_byzantine","start":395,"end":647,"type":"dynasty","name":{"fr":"Empire Byzantin (Libye)","en":"Byzantine Empire (Libya)","ar":"الإمبراطورية البيزنطية (ليبيا)"}},
+    {"id":"libya_umayyad","start":647,"end":750,"type":"dynasty","name":{"fr":"Empire Omeyyade (Libye)","en":"Umayyad Empire (Libya)","ar":"الخلافة الأموية (ليبيا)"}},
+    {"id":"libya_abbasid","start":750,"end":909,"type":"dynasty","name":{"fr":"Empire Abbasside (Libye)","en":"Abbasid Empire (Libya)","ar":"الخلافة العباسية (ليبيا)"}},   
+    {"id":"aghla_bid_influence_tripolitania","start":800,"end":909,"type":"influence","name":{"fr":"Influence aghlabide (Tripolitaine côtière)","en":"Aghlabid influence (Coastal Tripolitania)","ar":"النفوذ الأغلبي (ساحل طرابلس)"}},
+    {"id":"local_chiefs_fezzan","start":900,"end":1551,"type":"partial","name":{"fr":"Chefferies sahariennes (Fezzan)","en":"Saharan chiefdoms (Fezzan)","ar":"الزعامات الصحراوية (فزان)"}},
+    {"id":"local_chiefs","start":909,"end":1551,"type":"partial","name":{"fr":"Chefferies locales / Tripolitaine","en":"Local chiefdoms / Tripolitania","ar":"الزعامات المحلية / طرابلس"}}, 
+    {"id":"fatimid_control_tripolitania","start":909,"end":972,"type":"dynasty","name":{"fr":"Contrôle fatimide (Tripolitaine)","en":"Fatimid control (Tripolitania)","ar":"السيطرة الفاطمية (طرابلس)"}},
+   
+    {"id":"fatimid_influence_cyrenaica","start":909,"end":1050,"type":"influence","name":{"fr":"Influence fatimide (Cyrénaïque)","en":"Fatimid influence (Cyrenaica)","ar":"النفوذ الفاطمي (برقة)"}},
+    
+    {"id":"local_chiefs_cyrenaica","start":1050,"end":1517,"type":"partial","name":{"fr":"Pouvoirs tribaux et chefferies (Cyrénaïque)","en":"Tribal powers and chiefdoms (Cyrenaica)","ar":"السلطات القبلية (برقة)"}},
+   
+    {"id":"hafsid_influence_tripolitania","start":1200,"end":1510,"type":"influence","name":{"fr":"Influence hafside (Tripolitaine)","en":"Hafsid influence (Tripolitania)","ar":"النفوذ الحفصي (طرابلس)"}},
+    {"id":"spanish_knights_tripoli","start":1510,"end":1551,"type":"occupation","name":{"fr":"Occupation espagnole et chevaliers de Saint-Jean (Tripoli)","en":"Spanish and Knights of St John occupation (Tripoli)","ar":"الاحتلال الإسباني وفرسان القديس يوحنا (طرابلس)"}},
+    
+    {"id":"libya_ottoman","start":1551,"end":1911,"type":"dynasty","name":{"fr":"Empire Ottoman (Libye)","en":"Ottoman Empire (Libya)","ar":"الدولة العثمانية (ليبيا)"}},
+    {"id":"libya_italian_colonial","start":1911,"end":1943,"type":"dynasty","name":{"fr":"Colonisation italienne","en":"Italian Colonization","ar":"الاستعمار الإيطالي"}},
+    {"id":"libya_ww2_allies","start":1943,"end":1951,"type":"dynasty","name":{"fr":"Occupation alliée (Royaume de Libye en préparation)","en":"Allied Occupation (Kingdom of Libya preparation)","ar":"الاحتلال الحلفي (التحضير لمملكة ليبيا)"}},
+    {"id":"libya_kingdom","start":1951,"end":1969,"type":"dynasty","name":{"fr":"Royaume de Libye","en":"Kingdom of Libya","ar":"مملكة ليبيا"}},
+    {"id":"libya_gaddafi","start":1969,"end":2011,"type":"dynasty","name":{"fr":"Libye sous Kadhafi","en":"Libya under Gaddafi","ar":"ليبيا تحت حكم القذافي"}},
+    {"id":"libya_post2011","start":2011,"end":2025,"type":"dynasty","name":{"fr":"Libye post-révolution","en":"Post-Revolution Libya","ar":"ليبيا بعد الثورة"}}
+  ]
+}
